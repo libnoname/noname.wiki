@@ -1,4 +1,4 @@
-## noname 项目 Pull Request 提交指南
+## noname 项目 Pull Request 提交规范
 
 ### 编程风格与格式约定
 
