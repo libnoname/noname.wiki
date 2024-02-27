@@ -49,7 +49,7 @@
 
 1. 回到GitHub网站，进入你的`noname`仓库页面，你会看到一个提示，告知你有一个新的未推送分支。
 2. 点击“Compare & pull request”按钮或者直接导航到“Pull requests”选项卡并点击“New pull request”。
-3. 在对比页面，确认源分支是你的`your-feature-branch`，目标分支是`noname-project:PR-Branch`。
+3. 在对比页面，确认源分支是你的`your-feature-branch`，目标分支是`noname:PR-Branch`。
 4. 填写PR标题和详细描述，包括为何做这些修改、如何测试、以及是否解决了某个Issue（如果有相关联的issue，请提及issue编号如`#123`）。
 5. 如果项目有PR模板，务必按照模板填写所有必要信息。
 6. 确认所有信息无误后，点击“Create pull request”。
