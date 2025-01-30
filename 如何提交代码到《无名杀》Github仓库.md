@@ -2,7 +2,7 @@
 
 ### 步骤一：Fork项目到个人账户
 
-1. 访问`https://github.com/libccy/noname`。
+1. 访问`https://github.com/libnoname/noname`。
 2. 在页面右上角找到并点击"Fork"按钮，将该项目复制到您的GitHub个人账户下。
 
 ### 步骤二：Clone到本地并设置上游仓库
