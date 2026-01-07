@@ -15,7 +15,7 @@
 
 2. 添加原项目（upstream）作为远程仓库以便后续同步更新：
    ```
-   git remote add upstream https://github.com/libccy/noname.git
+   git remote add upstream https://github.com/libnoname/noname.git
    git fetch upstream
    ```
 
